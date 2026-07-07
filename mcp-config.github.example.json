@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "zoho-campaigns": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:Noche-Creativa/zoho-campaigns-mcp#v1.0.0"
+      ],
+      "env": {
+        "ZOHO_REGION": "com",
+        "ZOHO_CLIENT_ID": "TU_CLIENT_ID",
+        "ZOHO_CLIENT_SECRET": "TU_CLIENT_SECRET",
+        "ZOHO_REFRESH_TOKEN": "TU_REFRESH_TOKEN"
+      }
+    }
+  }
+}

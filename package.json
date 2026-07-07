@@ -1,0 +1,45 @@
+{
+  "name": "zoho-campaigns-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor MCP completo y seguro para Zoho Campaigns API v1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Noche-Creativa/zoho-campaigns-mcp.git"
+  },
+  "homepage": "https://github.com/Noche-Creativa/zoho-campaigns-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Noche-Creativa/zoho-campaigns-mcp/issues"
+  },
+  "files": [
+    "dist/*.js",
+    "dist/*.js.map",
+    "dist/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "zoho-campaigns-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "node --import tsx --test test/*.test.ts",
+    "check": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.17.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
